@@ -1,0 +1,6 @@
+check,free_vs_control,detail,p_value
+Sample ratio (50/50 expected),"21,098 vs 20,902",50.23% free,0.33887923920748797
+City mix (free/control),"Bengaluru: 34.4/34.1%, Gurugram: 17.7/18.2%, Hyderabad: 17.7/17.8%, Mumbai: 30.3/29.9%",,0.4924894781041237
+Tenure at launch (days),253.62 vs 256.57,"diff -2.95 [-5.16, -0.74]",0.008847049709197698
+Pre-launch orders per user (wk 1-8),3.41 vs 3.41,"diff -0.01 [-0.06, +0.05]",0.8256813902954211
+Pre-launch GMV per user (wk 1-8),1961.78 vs 1972.91,"diff -11.13 [-46.19, +23.93]",0.5337231001392787

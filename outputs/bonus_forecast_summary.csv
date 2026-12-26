@@ -1,0 +1,5 @@
+item,value
+mape_holt_winters,3.1164701161646877
+mape_seasonal_naive,3.9121208305246236
+forecast_total_28_nights,14157.05475618177
+last_28_nights_actual,14280.0

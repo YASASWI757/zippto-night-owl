@@ -1,0 +1,8 @@
+step,what,rows_affected,rows_after
+1,Raw rows in orders.csv,340249,340249
+2,"Rows with a non-standard city spelling (fixed, not removed)",102359,340249
+3,"Rows stamped in UTC (legacy_pos, converted +5:30 to IST)",102224,340249
+4,Duplicate rows removed (same order_id twice),3702,336547
+5,Test orders removed (is_test / C_TEST_QA),900,335647
+6,Refund rows moved to refunds table (linked by order_id),10005,325642
+7,Cancelled orders excluded,8661,316981

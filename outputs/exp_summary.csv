@@ -1,0 +1,7 @@
+item,value
+night_orders_per_user_lift_pct_ci_low,9.864501610364316
+night_orders_per_user_lift_pct_ci_high,19.899306487323948
+weekly_lift_slope_pp_per_week,-4.25794797681422
+weekly_lift_slope_p,0.0021533145059902032
+control_weekly_night_orders_slope,0.00046646253946990837
+control_weekly_slope_p,0.2280500913803714

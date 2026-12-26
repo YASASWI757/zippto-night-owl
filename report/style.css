@@ -1,0 +1,17 @@
+@page { size: A4; margin: 16mm 15mm; }
+body { font-family: "Inter", "Helvetica Neue", Arial, sans-serif; font-size: 10.5pt; line-height: 1.45;
+       color: #191919; max-width: none; margin: 0; }
+header { margin-bottom: 10px; }
+h1.title { font-size: 19pt; margin: 0 0 2px; }
+p.subtitle { font-size: 10.5pt; color: #666; margin: 0 0 6px; }
+h2 { font-size: 13.5pt; margin: 18px 0 6px; padding-bottom: 3px; border-bottom: 1px solid #ddd; }
+h3 { font-size: 11pt; margin: 12px 0 4px; }
+table { border-collapse: collapse; width: 100%; margin: 6px 0 10px; font-size: 9pt; }
+th, td { border-bottom: 1px solid #e3e3e3; padding: 3px 6px; vertical-align: top; }
+th { background: #f4f4f4; text-align: left; }
+img { width: 100%; max-width: 640px; display: block; margin: 6px auto; }
+pre { background: #f6f6f6; padding: 6px 8px; font-size: 8pt; white-space: pre-wrap; border-radius: 4px; }
+code { font-size: 8.5pt; }
+li { margin: 2px 0; }
+h2, h3 { break-after: avoid; } table, img, pre { break-inside: avoid; }
+col { width: auto !important; } table { table-layout: auto; } td:first-child, th:first-child { white-space: nowrap; }
