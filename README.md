@@ -9,7 +9,7 @@ India AI Open, Round 2, Data Analyst (Build). Midnight-to-4 AM delivery launched
 | Report (M1–M7 + bonus, 12 answers with queries) | [`report/report.pdf`](report/report.pdf) |
 | One-page CFO memo (M6) | [`report/cfo_memo.pdf`](report/cfo_memo.pdf) |
 | Answer table with the exact SQL | [`outputs/answer_table.md`](outputs/answer_table.md) |
-| Live dashboard (Streamlit) | **add link after deploying** |
+| Live dashboard (Streamlit) | <https://zippto-night-owl-9wuttjverzoefpbiuietzf.streamlit.app/> |
 | SQL | [`sql/`](sql/) |
 
 **Headline.** Night orders lose ₹21.52 each after the fixed night store cost; day orders make ₹97.17. Free night delivery raised night orders per user by 14.9%, but the lift faded from +37% to 0% over 8 weeks and cut contribution by ₹7.47 per user. Recommendation: keep nights in Bengaluru and Mumbai with the ₹25 fee, end free delivery, and pause Gurugram and Hyderabad.

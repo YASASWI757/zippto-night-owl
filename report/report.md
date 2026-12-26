@@ -142,7 +142,7 @@ The groups are balanced on everything that predicts ordering. Tenure differs by 
 
 ## M5. Dashboard
 
-Streamlit app (`app.py`), live at: **[add your Streamlit Community Cloud link here]**.
+Streamlit app (`app.py`), live at: **<https://zippto-night-owl-9wuttjverzoefpbiuietzf.streamlit.app/>**. Code: <https://github.com/YASASWI757/zippto-night-owl>.
 
 - **Filters:** city, hour band, week range, experiment group, and night/day.
 - **Headline numbers:** orders, GMV, AOV, margin per order, repeat rate and on-time %.
@@ -169,6 +169,8 @@ The decisions are mine and I can defend them: dedup after fixing time and city, 
 **How I checked it.**
 
 - I recomputed all 12 answers with independent pandas code; every number matched.
+- I re-ran the full pipeline from a fresh unzip on my own laptop and compared every result file with the original run (finding 4 below).
+- I removed each cleaning step on purpose and watched the answers move: without the UTC fix, night orders since launch fall from 29,343 to 23,876 and night margin looks ₹13 worse.
 - Ten check queries (`sql/03_checks.sql`) test each cleaning assumption, for example that the duplicate pairs are identical after the fixes, and that refunds link to delivered orders.
 - I reconciled totals: the per-order store-cost shares add up exactly to 16 × 56 × ₹2,300.
 - I read every chart.
@@ -178,6 +180,7 @@ The decisions are mine and I can defend them: dedup after fixing time and city, 
 1. *The first data profile misread refund rows as real orders.* It reported 1,473 "night orders before launch", 640 "night orders at day-only stores" and 163 "discounts above GMV". Taken at face value, these would have led to deleting or "fixing" valid rows. They were refund rows with their own later timestamps and negative GMV. The fix was to attribute each refund to its original order.
 2. *The first hour-band table had a "04–07" band.* Its rider cost showed ₹34, although the rate card says ₹42 for 04:00–05:59. The data has no orders between 04:00 and 05:59 at all, so the band label was misleading. I relabelled the bands.
 3. *The bootstrap CI changed between two runs.* DuckDB returns rows in no fixed order, so the seeded resampling drew different users each time. I added `ORDER BY` so results are reproducible.
+4. *The same fix was missing in the bonus code.* When I re-ran the whole pipeline from a fresh unzip on my own laptop and compared all 28 result files with the original run, 27 matched exactly but the bonus B1 confidence interval did not (−0.01421 vs −0.01430). The AI had fixed the row order in `experiment.py` but not in `bonus.py`. After the same `ORDER BY` fix, two runs give identical files. The rounded figure in this report did not change.
 
 ## Bonus
 
